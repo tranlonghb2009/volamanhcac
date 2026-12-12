@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Đăng nhập TikTok · Võ Lâm Ảnh Các</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>Đăng nhập thành công</h1>
+<p>Copy địa chỉ dưới đây và dán vào cửa sổ <b>tiktok_login.py</b> đang chờ.</p>
+<div id="url"></div>
+<button id="copy">Copy địa chỉ</button>
+<p class="small">Địa chỉ này chứa mã đăng nhập dùng một lần, đừng gửi cho người khác.</p>
+<script>
+  const u = location.href;
+  document.getElementById("url").textContent = u;
+  document.getElementById("copy").onclick = () => navigator.clipboard.writeText(u).then(() => {
+    document.getElementById("copy").textContent = "Đã copy ✓";
+  });
+</script>
+</main></body></html>

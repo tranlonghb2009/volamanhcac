@@ -1,0 +1,9 @@
+body{margin:0;background:#1a0c0d;color:#f3e6d8;font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px;text-align:left}
+h1{font-family:Georgia,serif;color:#fae0a0;letter-spacing:.06em}
+h2{color:#deb86e;font-size:18px;margin-top:28px}
+a{color:#fae0a0}
+img{border-radius:50%;display:block;margin-bottom:12px}
+.small{font-size:14px;color:#b39a8a}
+code,#url{display:block;background:#2a1617;border:1px solid #4a2a26;border-radius:8px;padding:12px;word-break:break-all}
+button{background:#deb86e;color:#2a1617;border:0;border-radius:8px;padding:10px 18px;font-weight:600;cursor:pointer;margin-top:12px}
